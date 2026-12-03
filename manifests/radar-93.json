@@ -12,11 +12,11 @@
   "edition_version": 1,
   "entity_id": 93,
   "entity_type": "radar",
-  "github_commit_sha": "",
-  "github_file_url": "",
+  "github_commit_sha": "d669c23841b5ca0f7417c458f1acb07f0bdc42bd",
+  "github_file_url": "https://github.com/wkapai/wkap-ledger/blob/main/radar/wkap-radar-feed-2026-12-03.html",
   "manifest_url": "https://github.com/wkapai/wkap-ledger/blob/main/manifests/radar-93.json",
   "market_date": "2026-12-03",
   "opentimestamp_target_url": "https://github.com/wkapai/wkap-ledger/blob/main/timestamps/radar-93.json",
-  "ots_proof_url": "",
-  "ots_status": "not_started"
+  "ots_proof_url": "https://github.com/wkapai/wkap-ledger/blob/main/timestamps/radar-93.json.ots",
+  "ots_status": "stamped"
 }
