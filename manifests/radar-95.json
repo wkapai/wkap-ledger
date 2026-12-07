@@ -1,0 +1,22 @@
+{
+  "canonical_url": "https://wkap.ai/radar/wkap-radar-feed-2026-12-07.html",
+  "challenge_invitation": "",
+  "content_sha256": "5126d78464437f840eb9b3ee0bdbb8f32009f8fb1919c2bac9131d75f5dca33d",
+  "content_sha256_covers": "sha256 over UTF-8 text: radar\\n{market_date}\\n{title}\\n{body_text}\\n{edition_version}\\n{cover_image_sha256}\\n{cover_logo_verified}\\n{challenge_invitation}. It does not cover rendered HTML, proof panels, manifests, or OpenTimestamp status.",
+  "cover_image_media_type": "image/jpeg",
+  "cover_image_sha256": "81bda0d67dadc913588a306a3318eb0b1cd9ab19debd630c4a57581ffbf8fd2e",
+  "cover_image_size_bytes": 187085,
+  "cover_image_source_url": "https://pbs.twimg.com/media/HY7V4RnaEAA6-zy?format=jpg&name=medium",
+  "cover_image_url": "https://wkap.ai/radar/assets/wkap-cover-2026-12-07.jpg",
+  "cover_logo_verified": true,
+  "edition_version": 1,
+  "entity_id": 95,
+  "entity_type": "radar",
+  "github_commit_sha": "",
+  "github_file_url": "",
+  "manifest_url": "https://github.com/wkapai/wkap-ledger/blob/main/manifests/radar-95.json",
+  "market_date": "2026-12-07",
+  "opentimestamp_target_url": "https://github.com/wkapai/wkap-ledger/blob/main/timestamps/radar-95.json",
+  "ots_proof_url": "",
+  "ots_status": "not_started"
+}
