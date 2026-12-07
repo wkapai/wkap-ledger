@@ -1,0 +1,12 @@
+{
+  "canonical_url": "https://wkap.ai/radar/wkap-radar-feed-2026-12-07.html",
+  "content_sha256": "5126d78464437f840eb9b3ee0bdbb8f32009f8fb1919c2bac9131d75f5dca33d",
+  "content_sha256_covers": "sha256 over UTF-8 text: radar\\n{market_date}\\n{title}\\n{body_text}\\n{edition_version}\\n{cover_image_sha256}\\n{cover_logo_verified}\\n{challenge_invitation}. It does not cover rendered HTML, proof panels, manifests, or OpenTimestamp status.",
+  "entity_id": 95,
+  "entity_type": "radar",
+  "github_commit_sha": "f667a7cf4a9b9947081ed06715ec2cba7809f5b3",
+  "github_file_url": "https://github.com/wkapai/wkap-ledger/blob/main/radar/wkap-radar-feed-2026-12-07.html",
+  "manifest_url": "https://github.com/wkapai/wkap-ledger/blob/main/manifests/radar-95.json",
+  "market_date": "2026-12-07",
+  "timestamp_target_version": "wkap-opentimestamp-target-v1"
+}
